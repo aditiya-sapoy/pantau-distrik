@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peta CCTV Tol</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<style>
+  html, body, #map { height: 100%; margin: 0; background: #000; }
+  #map { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .leaflet-tile { filter: grayscale(1) invert(1) contrast(.9) brightness(.92); }
+
+  .pin { width: 10px; height: 10px; border-radius: 50%; background: #fff; border: 2px solid #000;
+         box-shadow: 0 0 0 1.5px #fff; }
+  .pin.jkt { background: #000; border-color: #fff; box-shadow: 0 0 0 1.5px #000; }
+  .pin.sby { background: transparent; border: 2px solid #fff; box-shadow: none; }
+  .leaflet-marker-icon.cluster { background: #fff; color: #000; border-radius: 50%;
+         display: flex; align-items: center; justify-content: center;
+         font: 600 12px system-ui, sans-serif; box-shadow: 0 0 0 2px #000, 0 0 18px rgba(255,255,255,.3); }
+
+  .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #0a0a0a; color: #fff; border-radius: 8px; }
+  .leaflet-popup-content { margin: 10px; width: 320px !important; }
+  .leaflet-container a.leaflet-popup-close-button { color: #888; }
+  .cam iframe { width: 320px; height: 180px; border: 0; border-radius: 4px; display: block; background: #000; }
+  .cam .cap { margin-top: 8px; font-size: 12px; line-height: 1.35; }
+  .cam .cap b { display: block; font-weight: 600; }
+  .cam .cap span { color: #8a8a8a; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script>
+  const map = L.map("map", { zoomControl: false, attributionControl: false }).setView([-2.5, 118], 5);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(map);
+
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const clusters = L.markerClusterGroup({
+    maxClusterRadius: 45,
+    iconCreateFunction: c => L.divIcon({
+      html: String(c.getChildCount()), className: "cluster",
+      iconSize: [34, 34], iconAnchor: [17, 17]
+    })
+  });
+  const pin = L.divIcon({ html: '<div class="pin"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
+  const pinJkt = L.divIcon({ html: '<div class="pin jkt"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
+  const pinSby = L.divIcon({ html: '<div class="pin sby"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
+
+  Promise.all([fetch("cams.json").then(r => r.json()), fetch("jakarta.json").then(r => r.json()),
+               fetch("surabaya.json").then(r => r.json())]).then(([tol, jkt, sby]) => {
+    const layers = [...tol.map(c => [c, pin]), ...jkt.map(c => [c, pinJkt]), ...sby.map(c => [c, pinSby])].map(([c, icon]) => {
+      const m = L.marker([c.la, c.lo], { icon });
+      m.bindPopup(
+        '<div class="cam"><iframe src="' + esc(c.e) + '" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>' +
+        '<div class="cap"><b>' + esc(c.n) + '</b><span>' + esc(c.r) + '</span></div></div>',
+        { maxWidth: 340, minWidth: 340, autoPanPadding: [30, 30] }
+      );
+      return m;
+    });
+    clusters.addLayers(layers);
+    map.addLayer(clusters);
+    window.__cams = tol.length + jkt.length + sby.length;
+  });
+</script>
+</body>
+</html>
