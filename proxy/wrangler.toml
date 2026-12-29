@@ -1,0 +1,6 @@
+name = "pantau-distrik-proxy"
+main = "proxy.js"
+compatibility_date = "2025-12-01"
+
+[vars]
+TARGET_HOSTS = "jmlive.jasamarga.com,pub2.hk-opt.com,pub.hk-opt.com,pptrlive.co.id,stream.bsdtol.com,cctv.ctptollways.com,live.pbtr.co.id"
