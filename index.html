@@ -13,8 +13,7 @@
 
   .pin { width: 10px; height: 10px; border-radius: 50%; background: #fff; border: 2px solid #000;
          box-shadow: 0 0 0 1.5px #fff; }
-  .pin.jkt { background: #000; border-color: #fff; box-shadow: 0 0 0 1.5px #000; }
-  .pin.sby { background: transparent; border: 2px solid #fff; box-shadow: none; }
+  .pin.city { background: #fff; border-color: #777; box-shadow: 0 0 0 1.5px #fff; }
   .leaflet-marker-icon.cluster { background: #fff; color: #000; border-radius: 50%;
          display: flex; align-items: center; justify-content: center;
          font: 600 12px system-ui, sans-serif; box-shadow: 0 0 0 2px #000, 0 0 18px rgba(255,255,255,.3); }
@@ -45,23 +44,23 @@
     })
   });
   const pin = L.divIcon({ html: '<div class="pin"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
-  const pinJkt = L.divIcon({ html: '<div class="pin jkt"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
-  const pinSby = L.divIcon({ html: '<div class="pin sby"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
+  const pinCity = L.divIcon({ html: '<div class="pin city"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
 
-  Promise.all([fetch("cams.json").then(r => r.json()), fetch("jakarta.json").then(r => r.json()),
-               fetch("surabaya.json").then(r => r.json())]).then(([tol, jkt, sby]) => {
-    const layers = [...tol.map(c => [c, pin]), ...jkt.map(c => [c, pinJkt]), ...sby.map(c => [c, pinSby])].map(([c, icon]) => {
+  Promise.all([fetch("cams.json").then(r => r.json()), fetch("bandung.json").then(r => r.json())]).then(([tol, bandung]) => {
+    const layers = [...tol.map(c => [c, pin]), ...bandung.map(c => [c, pinCity])].map(([c, icon]) => {
       const m = L.marker([c.la, c.lo], { icon });
+      const src = c.e.startsWith("player.html?u=") && c.e.slice(13).startsWith("&") ? "" : c.e;
+      if (!src) return null;
       m.bindPopup(
-        '<div class="cam"><iframe src="' + esc(c.e) + '" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>' +
+        '<div class="cam"><iframe src="' + esc(src) + '" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>' +
         '<div class="cap"><b>' + esc(c.n) + '</b><span>' + esc(c.r) + '</span></div></div>',
         { maxWidth: 340, minWidth: 340, autoPanPadding: [30, 30] }
       );
       return m;
-    });
+    }).filter(Boolean);
     clusters.addLayers(layers);
     map.addLayer(clusters);
-    window.__cams = tol.length + jkt.length + sby.length;
+    window.__cams = tol.length + bandung.length;
   });
 </script>
 </body>
