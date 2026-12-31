@@ -43,11 +43,19 @@
 
   #bar { position: absolute; top: 10px; right: 10px; z-index: 800; background: #0a0a0acc; color: #fff;
          font: 12px system-ui, sans-serif; padding: 6px 10px; border-radius: 6px; backdrop-filter: blur(4px); }
+  #controls { position: absolute; top: 50px; left: 10px; z-index: 800; background: #0a0a0acc; color: #fff;
+              font: 12px system-ui, sans-serif; padding: 8px 12px; border-radius: 6px; backdrop-filter: blur(4px);
+              display: flex; flex-direction: column; gap: 6px; border: 1px solid #333; }
+  #controls label { display: flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; }
 </style>
 </head>
 <body>
 <div id="map"></div>
 <div id="bar">memuat…</div>
+<div id="controls">
+  <label><input type="checkbox" id="chkCuaca" checked> Cuaca BMKG</label>
+  <label><input type="checkbox" id="chkCctv" checked> CCTV</label>
+</div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
@@ -173,7 +181,17 @@
   window.cityPins = [];
 
   // Pinpoint cuaca tiap kota
-  KOTA_CUACA.forEach(createCityPin);
+  const cuacaLayers = L.layerGroup();
+  KOTA_CUACA.forEach(k => cuacaLayers.addLayer(createCityPin(k)));
+  cuacaLayers.addTo(map);
+
+  const cctvLayers = L.layerGroup();
+  document.getElementById("chkCuaca").onchange = e => {
+    e.target.checked ? map.addLayer(cuacaLayers) : map.removeLayer(cuacaLayers);
+  };
+  document.getElementById("chkCctv").onchange = e => {
+    e.target.checked ? map.addLayer(cctvLayers) : map.removeLayer(cctvLayers);
+  };
 
   // (Fungsi cuaca CCTV dihapus)
 
@@ -208,7 +226,8 @@
       layers.push(m);
     }
     clusters.addLayers(layers);
-    map.addLayer(clusters);
+    cctvLayers.addLayer(clusters);
+    if (document.getElementById("chkCctv").checked) map.addLayer(cctvLayers);
     bar.textContent = layers.length + " kamera · " + deadCount + " mati";
     window.__cams = layers.length;
   });
