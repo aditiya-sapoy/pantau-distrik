@@ -15,6 +15,14 @@
          box-shadow: 0 0 0 1.5px #fff; }
   .pin.city { background: #fff; border-color: #777; box-shadow: 0 0 0 1.5px #fff; }
   .pin.dead { background: transparent; border: 2px dashed #666; box-shadow: none; opacity: .45; }
+  .weather-pin { position: relative; background: #111e; border: 1px solid #444; color: #fff; padding: 4px 8px; border-radius: 20px;
+                 font: 600 11px system-ui, sans-serif; display: flex; align-items: center; gap: 6px;
+                 backdrop-filter: blur(4px); box-shadow: 0 4px 12px rgba(0,0,0,.5); white-space: nowrap; }
+  /* Pin cuaca ada di pane sendiri (z 650) di atas klaster CCTV */
+  .weather-pin .lbl { display: none; }
+  #map.zoom-dekat .weather-pin .lbl { display: inline; }
+  .weather-pin::after { content: ""; position: absolute; left: 50%; bottom: -6px; width: 1px; height: 6px;
+                 background: #888; }
   .leaflet-marker-icon.cluster { background: #fff; color: #000; border-radius: 50%;
          display: flex; align-items: center; justify-content: center;
          font: 600 12px system-ui, sans-serif; box-shadow: 0 0 0 2px #000, 0 0 18px rgba(255,255,255,.3); }
@@ -45,6 +53,13 @@
 <script>
   const map = L.map("map", { zoomControl: false, attributionControl: false }).setView([-2.5, 118], 5);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(map);
+
+  // Pane khusus cuaca: selalu di atas klaster CCTV, di bawah popup
+  const paneCuaca = map.createPane("cuaca");
+  paneCuaca.style.zIndex = 650;
+  const aturZoom = () => map.getContainer().classList.toggle("zoom-dekat", map.getZoom() >= 8);
+  map.on("zoomend", aturZoom);
+  aturZoom();
 
   const esc = s => String(s).replace(/[&<>\"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const clusters = L.markerClusterGroup({
@@ -110,23 +125,27 @@
   function createCityPin(k) {
     const el = document.createElement("div");
     el.className = "weather-pin";
-    el.innerHTML = '<span>' + esc(k.nama) + '</span><span>⏳</span>';
+    el.innerHTML = '<span>⏳</span><span class="lbl">' + esc(k.nama) + '</span>';
 
     const pop = document.createElement("div");
     pop.className = "weather-pop";
     pop.innerHTML = '<div style="font-size:11px;color:#888">Memuat cuaca BMKG ' + esc(k.nama) + '…</div>';
 
-    const m = L.marker([k.la, k.lo], { icon: L.divIcon({ html: el, className: "", iconSize: [110, 30], iconAnchor: [55, 15] }), keyboard: false, zIndexOffset: 1000 });
+    const m = L.marker([k.la, k.lo], {
+      pane: "cuaca",
+      icon: L.divIcon({ html: el, className: "", iconSize: [40, 24], iconAnchor: [20, 12] }),
+      keyboard: false
+    });
     m.bindPopup(pop, { maxWidth: 300 });
 
     getWeatherCity(k.adm4).then(cur => {
       if (!cur) {
-        el.innerHTML = '<span>' + esc(k.nama) + '</span><span>🌦</span>';
+        el.innerHTML = '<span>🌦</span><span class="lbl">' + esc(k.nama) + '</span>';
         pop.innerHTML = '<div style="font-size:12px;color:#a88">Gagal memuat cuaca BMKG</div>';
         return;
       }
       const lok = cur.lokasi || {};
-      el.innerHTML = '<img src="' + cur.icon + '" alt="" width="20" height="20"><span><b>' + esc(k.nama) + '</b> ' + cur.t + '°C</span>';
+      el.innerHTML = '<img src="' + cur.icon + '" alt="" width="20" height="20"><span class="lbl"><b>' + esc(k.nama) + '</b> ' + cur.t + '°C</span>';
       pop.innerHTML =
         '<div style="font-size:11px;color:#888;margin-bottom:6px">Prakiraan BMKG — ' + esc(lok.kotkab || k.nama) + '</div>' +
         '<div style="display:flex;gap:10px;align-items:center">' +
