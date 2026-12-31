@@ -167,12 +167,11 @@
   const bar = document.getElementById("bar");
   const weatherCache = {};
   window.cityPins = [];
+  window.kotaCuaca = [];
 
   // Pinpoint cuaca tiap kota
   const cuacaLayers = L.layerGroup();
-  window.kotaCuaca = [];
   const loadKotaCuaca = () => {
-    // Hapus pin lama
     cuacaLayers.remove();
     cuacaLayers.clearLayers();
     window.cityPins = [];
@@ -186,10 +185,6 @@
     map.addLayer(cuacaLayers);
     bar.textContent = (window.__cams || 0) + " kamera · " + (window.deadCount || 0) + " mati · " + todos.length + " kota cuaca";
   };
-
-  const bar = document.getElementById("bar");
-  const weatherCache = {};
-  window.cityPins = [];
 
   document.getElementById("chkCuaca").onchange = e => {
     e.target.checked ? map.addLayer(cuacaLayers) : map.removeLayer(cuacaLayers);
