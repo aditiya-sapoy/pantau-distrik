@@ -55,8 +55,7 @@
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(map);
 
   // Tombol zoom
-  L.zoomControl({ position: "topleft" }).addTo(map);
-  // (panetelefon pukul) di bawah
+  L.control.zoom({ position: "topleft" }).addTo(map);
 
   // Pane khusus cuaca: selalu di atas klaster CCTV, di bawah popup
   const paneCuaca = map.createPane("cuaca");
