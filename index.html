@@ -63,12 +63,11 @@
   const aturZoom = () => {
     const z = map.getZoom();
     const el = document.getElementById("map");
-    if (el) el.classList.toggle("zoom-dekat", z >= 6);
+    if (el) el.classList.toggle("zoom-dekat", z >= 9);
   };
   map.on("zoomend", aturZoom);
   map.on("moveend", aturZoom);
   aturZoom();
-  window.setInterval(aturZoom, 2000);
 
   const esc = s => String(s).replace(/[&<>\"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const clusters = L.markerClusterGroup({
