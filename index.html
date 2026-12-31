@@ -89,25 +89,13 @@
   const pinCity = L.divIcon({ html: '<div class="pin city"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
   const pinDead = L.divIcon({ html: '<div class="pin dead"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
 
-  // Peta cuaca per Kota (pinpoint kota, bukan per CCTV)
-  const KOTA_CUACA = [
-    { nama: "Jakarta", adm4: "31.71.03.1001", la: -6.1864, lo: 106.8341 },
-    { nama: "Bogor", adm4: "32.71.01.1001", la: -6.5950, lo: 106.8167 },
-    { nama: "Bekasi", adm4: "32.75.01.1001", la: -6.2324, lo: 106.9801 },
-    { nama: "Tangerang", adm4: "36.71.01.1001", la: -6.1783, lo: 106.6319 },
-    { nama: "Bandung", adm4: "32.73.03.1001", la: -6.9175, lo: 107.6191 },
-    { nama: "Cirebon", adm4: "32.75.02.1001", la: -6.7320, lo: 108.5523 },
-    { nama: "Serang", adm4: "36.73.01.1001", la: -6.1154, lo: 106.1503 },
-    { nama: "Semarang", adm4: "33.74.01.1001", la: -6.9666, lo: 110.4197 },
-    { nama: "Surakarta", adm4: "33.72.01.1001", la: -7.5755, lo: 110.8242 },
-    { nama: "Surabaya", adm4: "35.78.03.1001", la: -7.2575, lo: 112.7521 },
-    { nama: "Malang", adm4: "35.73.01.1001", la: -7.9666, lo: 112.6326 },
-    { nama: "Probolinggo", adm4: "35.74.01.1001", la: -7.7543, lo: 113.2159 },
+  // Peta cuaca per Kota (pinpoint kota, bukan per CCTV) — di-load dinamis dari kota_cuaca.json
+  let KOTA_CUACA = [
+    { nama: "Jakarta", adm4: "31.71.01.1001", la: -6.1864, lo: 106.8341 },
+    { nama: "Bandung", adm4: "32.73.01.1001", la: -6.9175, lo: 107.6191 },
+    { nama: "Surabaya", adm4: "35.78.01.1001", la: -7.2575, lo: 112.7521 },
     { nama: "Medan", adm4: "12.71.01.1001", la: 3.5952, lo: 98.6722 },
-    { nama: "Padang", adm4: "13.71.01.1001", la: -0.9471, lo: 100.3543 },
-    { nama: "Pekanbaru", adm4: "14.71.01.1001", la: 0.5071, lo: 101.4478 },
-    { nama: "Palembang", adm4: "16.71.01.1001", la: -2.9909, lo: 104.7565 },
-    { nama: "Bengkulu", adm4: "17.71.01.1001", la: -3.7925, lo: 102.2608 }
+    { nama: "Semarang", adm4: "33.74.01.1001", la: -6.9666, lo: 110.4197 }
   ];
 
   async function getWeatherCity(adm4) {
@@ -182,13 +170,40 @@
 
   // Pinpoint cuaca tiap kota
   const cuacaLayers = L.layerGroup();
-  KOTA_CUACA.forEach(k => cuacaLayers.addLayer(createCityPin(k)));
-  cuacaLayers.addTo(map);
+  window.kotaCuaca = [];
+  const loadKotaCuaca = () => {
+    // Hapus pin lama
+    cuacaLayers.remove();
+    cuacaLayers.clearLayers();
+    window.cityPins = [];
+    const todos = KOTA_CUACA.map(k => {
+      const m = createCityPin(k);
+      cuacaLayers.addLayer(m);
+      window.cityPins.push(m);
+      window.kotaCuaca.push({ nama: k.nama, adm4: k.adm4 });
+      return m;
+    });
+    map.addLayer(cuacaLayers);
+    bar.textContent = (window.__cams || 0) + " kamera · " + (window.deadCount || 0) + " mati · " + todos.length + " kota cuaca";
+  };
 
-  const cctvLayers = L.layerGroup();
+  const bar = document.getElementById("bar");
+  const weatherCache = {};
+  window.cityPins = [];
+
   document.getElementById("chkCuaca").onchange = e => {
     e.target.checked ? map.addLayer(cuacaLayers) : map.removeLayer(cuacaLayers);
   };
+
+  fetch("kota_cuaca.json")
+    .then(r => r.json())
+    .then(kota => {
+      KOTA_CUACA = kota;
+      loadKotaCuaca();
+    })
+    .catch(() => loadKotaCuaca());
+
+  const cctvLayers = L.layerGroup();
   document.getElementById("chkCctv").onchange = e => {
     e.target.checked ? map.addLayer(cctvLayers) : map.removeLayer(cctvLayers);
   };
