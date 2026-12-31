@@ -54,6 +54,10 @@
   const map = L.map("map", { zoomControl: false, attributionControl: false }).setView([-2.5, 118], 5);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(map);
 
+  // Tombol zoom
+  L.zoomControl({ position: "topleft" }).addTo(map);
+  // (panetelefon pukul) di bawah
+
   // Pane khusus cuaca: selalu di atas klaster CCTV, di bawah popup
   const paneCuaca = map.createPane("cuaca");
   paneCuaca.style.zIndex = 650;
