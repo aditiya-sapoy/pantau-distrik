@@ -57,7 +57,11 @@
   // Pane khusus cuaca: selalu di atas klaster CCTV, di bawah popup
   const paneCuaca = map.createPane("cuaca");
   paneCuaca.style.zIndex = 650;
-  const aturZoom = () => map.getContainer().classList.toggle("zoom-dekat", map.getZoom() >= 8);
+  const aturZoom = () => {
+    const z = map.getZoom();
+    const el = document.getElementById("map");
+    if (el) el.classList.toggle("zoom-dekat", z >= 6);
+  };
   map.on("zoomend", aturZoom);
   aturZoom();
 
