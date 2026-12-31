@@ -91,11 +91,11 @@
 
   // Peta cuaca per Kota (pinpoint kota, bukan per CCTV) — di-load dinamis dari kota_cuaca.json
   let KOTA_CUACA = [
-    { nama: "Jakarta", adm4: "31.71.01.1001", la: -6.1864, lo: 106.8341 },
-    { nama: "Bandung", adm4: "32.73.01.1001", la: -6.9175, lo: 107.6191 },
-    { nama: "Surabaya", adm4: "35.78.01.1001", la: -7.2575, lo: 112.7521 },
-    { nama: "Medan", adm4: "12.71.01.1001", la: 3.5952, lo: 98.6722 },
-    { nama: "Semarang", adm4: "33.74.01.1001", la: -6.9666, lo: 110.4197 }
+    { nama: "Jakarta", adm4: "31.71.01.1001", la: -6.1864, lo: 106.8341, pulau: "Jawa" },
+    { nama: "Bandung", adm4: "32.73.01.1001", la: -6.9175, lo: 107.6191, pulau: "Jawa" },
+    { nama: "Surabaya", adm4: "35.78.01.1001", la: -7.2575, lo: 112.7521, pulau: "Jawa" },
+    { nama: "Medan", adm4: "12.71.01.1001", la: 3.5952, lo: 98.6722, pulau: "Sumatra" },
+    { nama: "Semarang", adm4: "33.74.01.1001", la: -6.9666, lo: 110.4197, pulau: "Jawa" }
   ];
 
   // Antrean 4 jalur: BMKG balas 429/403 kalau 45 permintaan ditembak bareng
@@ -143,6 +143,24 @@
     });
   }
 
+  function renderPin(el, pop, k, cur) {
+    if (!cur) {
+      el.innerHTML = '<span>🌦</span><span class="lbl">' + esc(k.nama) + '</span>';
+      pop.innerHTML = '<div style="font-size:12px;color:#a88">Gagal memuat cuaca BMKG</div>';
+      return;
+    }
+    const lok = cur.lokasi || {};
+    el.innerHTML = '<img src="' + cur.icon + '" alt="" width="20" height="20"><span class="lbl"><b>' + esc(k.nama) + '</b> ' + cur.t + '°C</span>';
+    pop.innerHTML =
+      '<div style="font-size:11px;color:#888;margin-bottom:6px">Prakiraan BMKG — ' + esc(lok.kotkab || k.nama) + '</div>' +
+      '<div style="display:flex;gap:10px;align-items:center">' +
+        '<img src="' + cur.icon + '" width="44" alt="">' +
+        '<div><div class="temp">' + cur.t + '°C</div><div class="desc">' + cur.desc + '</div></div>' +
+      '</div>' +
+      '<div class="meta" style="margin-top:8px">Kelembapan ' + cur.hu + '% · Angin ' + cur.ws + ' km/j (' + cur.wd + ')<br>' +
+        'Perbaruan ' + cur.jam + ' WIB · adm4 ' + k.adm4 + '</div>';
+  }
+
   function createCityPin(k) {
     const el = document.createElement("div");
     el.className = "weather-pin";
@@ -158,28 +176,20 @@
       keyboard: false
     });
     m.bindPopup(pop, { maxWidth: 300 });
+    m._k = k;
+    m._el = el;
+    m._pop = pop;
 
-    getWeatherCity(k.adm4).then(cur => {
-      if (!cur) {
-        el.innerHTML = '<span>🌦</span><span class="lbl">' + esc(k.nama) + '</span>';
-        pop.innerHTML = '<div style="font-size:12px;color:#a88">Gagal memuat cuaca BMKG</div>';
-        return;
-      }
-      const lok = cur.lokasi || {};
-      el.innerHTML = '<img src="' + cur.icon + '" alt="" width="20" height="20"><span class="lbl"><b>' + esc(k.nama) + '</b> ' + cur.t + '°C</span>';
-      pop.innerHTML =
-        '<div style="font-size:11px;color:#888;margin-bottom:6px">Prakiraan BMKG — ' + esc(lok.kotkab || k.nama) + '</div>' +
-        '<div style="display:flex;gap:10px;align-items:center">' +
-          '<img src="' + cur.icon + '" width="44" alt="">' +
-          '<div><div class="temp">' + cur.t + '°C</div><div class="desc">' + cur.desc + '</div></div>' +
-        '</div>' +
-        '<div class="meta" style="margin-top:8px">Kelembapan ' + cur.hu + '% · Angin ' + cur.ws + ' km/j (' + cur.wd + ')<br>' +
-          'Perbaruan ' + cur.jam + ' WIB · adm4 ' + k.adm4 + '</div>';
-    });
+    getWeatherCity(k.adm4).then(cur => renderPin(el, pop, k, cur));
 
     m.addTo(map);
     return m;
   }
+
+  const refreshPin = m => {
+    delete weatherCache[m._k.adm4];
+    getWeatherCity(m._k.adm4).then(cur => renderPin(m._el, m._pop, m._k, cur));
+  };
 
   const bar = document.getElementById("bar");
   const weatherCache = {};
@@ -200,6 +210,11 @@
       return m;
     });
     map.addLayer(cuacaLayers);
+    // Auto-refresh 1 menit per pulau; jadwal awal digilir biar request tidak menumpuk
+    const pulau = [...new Set(KOTA_CUACA.map(k => k.pulau))];
+    pulau.forEach((p, i) => setTimeout(() => setInterval(() => {
+      window.cityPins.filter(m => m._k.pulau === p).forEach(refreshPin);
+    }, 60000), Math.round(i * 60000 / pulau.length)));
     bar.textContent = (window.__cams || 0) + " kamera · " + (window.deadCount || 0) + " mati · " + todos.length + " kota cuaca";
   };
 
