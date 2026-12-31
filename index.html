@@ -58,11 +58,28 @@
   const pinCity = L.divIcon({ html: '<div class="pin city"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
   const pinDead = L.divIcon({ html: '<div class="pin dead"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
 
-  const bar = document.getElementById("bar");
-  const weatherCache = {};
+  // Peta cuaca per Kota (pinpoint kota, bukan per CCTV)
+  const KOTA_CUACA = [
+    { nama: "Jakarta", adm4: "31.71.03.1001", la: -6.1864, lo: 106.8341 },
+    { nama: "Bogor", adm4: "32.71.01.1001", la: -6.5950, lo: 106.8167 },
+    { nama: "Bekasi", adm4: "32.75.01.1001", la: -6.2324, lo: 106.9801 },
+    { nama: "Tangerang", adm4: "36.71.01.1001", la: -6.1783, lo: 106.6319 },
+    { nama: "Bandung", adm4: "32.73.03.1001", la: -6.9175, lo: 107.6191 },
+    { nama: "Cirebon", adm4: "32.75.02.1001", la: -6.7320, lo: 108.5523 },
+    { nama: "Serang", adm4: "36.73.01.1001", la: -6.1154, lo: 106.1503 },
+    { nama: "Semarang", adm4: "33.74.01.1001", la: -6.9666, lo: 110.4197 },
+    { nama: "Surakarta", adm4: "33.72.01.1001", la: -7.5755, lo: 110.8242 },
+    { nama: "Surabaya", adm4: "35.78.03.1001", la: -7.2575, lo: 112.7521 },
+    { nama: "Malang", adm4: "35.73.01.1001", la: -7.9666, lo: 112.6326 },
+    { nama: "Probolinggo", adm4: "35.74.01.1001", la: -7.7543, lo: 113.2159 },
+    { nama: "Medan", adm4: "12.71.01.1001", la: 3.5952, lo: 98.6722 },
+    { nama: "Padang", adm4: "13.71.01.1001", la: -0.9471, lo: 100.3543 },
+    { nama: "Pekanbaru", adm4: "14.71.01.1001", la: 0.5071, lo: 101.4478 },
+    { nama: "Palembang", adm4: "16.71.01.1001", la: -2.9909, lo: 104.7565 },
+    { nama: "Bengkulu", adm4: "17.71.01.1001", la: -3.7925, lo: 102.2608 }
+  ];
 
-  async function getWeather(adm4) {
-    if (!adm4) return null;
+  async function getWeatherCity(adm4) {
     if (weatherCache[adm4]) return weatherCache[adm4];
     try {
       const r = await fetch("https://www.bmkg.go.id/publik/cuaca/" + adm4, { headers: { "Accept": "application/json" } });
@@ -81,12 +98,6 @@
         desc: cur.weather_desc,
         icon: cur.image,
         jam: (cur.local_datetime || "").slice(11, 16),
-        next: flat.slice(i + 1, i + 4).map(x => ({
-          jam: (x.local_datetime || "").slice(11, 16),
-          t: x.t,
-          desc: x.weather_desc,
-          icon: x.image
-        })),
         lokasi: d.lokasi
       };
       weatherCache[adm4] = out;
@@ -96,32 +107,48 @@
     }
   }
 
-  function createWeatherBox(c) {
-    const box = document.createElement("div");
-    box.className = "weather";
-    const adm4 = c.w;
-    if (!adm4) {
-      box.innerHTML = '<div style="font-size:11px;color:#888;padding:4px">Cuaca BMKG tidak tersedia</div>';
-      return box;
-    }
-    box.innerHTML = '<div style="font-size:11px;color:#888;padding:4px">Memuat cuaca BMKG (adm4: ' + adm4 + ')…</div>';
-    getWeather(adm4).then(cur => {
+  function createCityPin(k) {
+    const el = document.createElement("div");
+    el.className = "weather-pin";
+    el.innerHTML = '<span>' + esc(k.nama) + '</span><span>⏳</span>';
+
+    const pop = document.createElement("div");
+    pop.className = "weather-pop";
+    pop.innerHTML = '<div style="font-size:11px;color:#888">Memuat cuaca BMKG ' + esc(k.nama) + '…</div>';
+
+    const m = L.marker([k.la, k.lo], { icon: L.divIcon({ html: el, className: "", iconSize: [110, 30], iconAnchor: [55, 15] }), keyboard: false, zIndexOffset: 1000 });
+    m.bindPopup(pop, { maxWidth: 300 });
+
+    getWeatherCity(k.adm4).then(cur => {
       if (!cur) {
-        box.innerHTML = '<div style="font-size:11px;color:#a88;padding:4px">Gagal memuat cuaca BMKG</div>';
+        el.innerHTML = '<span>' + esc(k.nama) + '</span><span>🌦</span>';
+        pop.innerHTML = '<div style="font-size:12px;color:#a88">Gagal memuat cuaca BMKG</div>';
         return;
       }
       const lok = cur.lokasi || {};
-      const nama = [lok.desa, lok.kecamatan].filter(Boolean).join(", ") || lok.kotkab || "";
-      box.innerHTML =
-        '<img src="' + cur.icon + '" alt="">' +
-        '<div class="txt">' +
-          '<div><span class="temp">' + cur.t + '°C</span><b>' + cur.desc + '</b></div>' +
-          '<div>Kelembapan ' + cur.hu + '% · Angin ' + cur.ws + ' km/j (' + cur.wd + ')</div>' +
-          '<div class="meta">' + nama + ' · ' + (lok.kotkab || '') + ' · ' + cur.jam + ' WIB · adm4 ' + adm4 + '</div>' +
-        '</div>';
+      el.innerHTML = '<img src="' + cur.icon + '" alt="" width="20" height="20"><span><b>' + esc(k.nama) + '</b> ' + cur.t + '°C</span>';
+      pop.innerHTML =
+        '<div style="font-size:11px;color:#888;margin-bottom:6px">Prakiraan BMKG — ' + esc(lok.kotkab || k.nama) + '</div>' +
+        '<div style="display:flex;gap:10px;align-items:center">' +
+          '<img src="' + cur.icon + '" width="44" alt="">' +
+          '<div><div class="temp">' + cur.t + '°C</div><div class="desc">' + cur.desc + '</div></div>' +
+        '</div>' +
+        '<div class="meta" style="margin-top:8px">Kelembapan ' + cur.hu + '% · Angin ' + cur.ws + ' km/j (' + cur.wd + ')<br>' +
+          'Perbaruan ' + cur.jam + ' WIB · adm4 ' + k.adm4 + '</div>';
     });
-    return box;
+
+    m.addTo(map);
+    return m;
   }
+
+  const bar = document.getElementById("bar");
+  const weatherCache = {};
+  window.cityPins = [];
+
+  // Pinpoint cuaca tiap kota
+  KOTA_CUACA.forEach(createCityPin);
+
+  // (Fungsi cuaca CCTV dihapus)
 
   Promise.all([
     fetch("cams.json").then(r => r.json()),
@@ -149,9 +176,6 @@
       cap.className = "cap";
       cap.innerHTML = '<b>' + esc(c.n) + '</b><span>' + esc(c.r) + (dead ? ' · stream mati' : '') + '</span>';
       pop.appendChild(cap);
-
-      // Widget cuaca spesifik per titik berdasarkan adm4 (`c.w`)
-      pop.appendChild(createWeatherBox(c));
 
       m.bindPopup(pop, { maxWidth: 340, minWidth: 340, autoPanPadding: [30, 30] });
       layers.push(m);
