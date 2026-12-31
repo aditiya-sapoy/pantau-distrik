@@ -98,32 +98,49 @@
     { nama: "Semarang", adm4: "33.74.01.1001", la: -6.9666, lo: 110.4197 }
   ];
 
+  // Antrean 4 jalur: BMKG balas 429/403 kalau 45 permintaan ditembak bareng
+  const jalur = [0, 1, 2, 3].map(() => Promise.resolve());
+  let giliran = 0;
+  const antri = fn => {
+    const i = giliran++ % jalur.length;
+    const p = jalur[i].then(fn);
+    jalur[i] = p.catch(() => {});
+    return p;
+  };
+
   async function getWeatherCity(adm4) {
     if (weatherCache[adm4]) return weatherCache[adm4];
-    try {
-      const r = await fetch("https://www.bmkg.go.id/publik/cuaca/" + adm4, { headers: { "Accept": "application/json" } });
-      const j = await r.json();
-      const d = j.data[0];
-      const flat = d.cuaca.flat();
-      const now = Date.now();
-      let i = flat.findIndex(x => new Date(x.datetime).getTime() >= now - 3600e3);
-      if (i < 0) i = 0;
-      const cur = flat[i];
-      const out = {
-        t: cur.t,
-        hu: cur.hu,
-        ws: cur.ws,
-        wd: cur.wd,
-        desc: cur.weather_desc,
-        icon: cur.image,
-        jam: (cur.local_datetime || "").slice(11, 16),
-        lokasi: d.lokasi
-      };
-      weatherCache[adm4] = out;
-      return out;
-    } catch (e) {
+    return antri(async () => {
+      if (weatherCache[adm4]) return weatherCache[adm4];
+      for (let coba = 0; coba < 3; coba++) {
+        try {
+          const r = await fetch("https://www.bmkg.go.id/publik/cuaca/" + adm4, { headers: { "Accept": "application/json" } });
+          if (!r.ok) throw new Error(r.status);
+          const j = await r.json();
+          const d = j.data[0];
+          const flat = d.cuaca.flat();
+          const now = Date.now();
+          let i = flat.findIndex(x => new Date(x.datetime).getTime() >= now - 3600e3);
+          if (i < 0) i = 0;
+          const cur = flat[i];
+          const out = {
+            t: cur.t,
+            hu: cur.hu,
+            ws: cur.ws,
+            wd: cur.wd,
+            desc: cur.weather_desc,
+            icon: cur.image,
+            jam: (cur.local_datetime || "").slice(11, 16),
+            lokasi: d.lokasi
+          };
+          weatherCache[adm4] = out;
+          return out;
+        } catch (e) {
+          await new Promise(r => setTimeout(r, 500 * (coba + 1)));
+        }
+      }
       return null;
-    }
+    });
   }
 
   function createCityPin(k) {
