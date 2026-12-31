@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Peta CCTV Tol</title>
+<title>Peta CCTV Tol & Cuaca BMKG</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <style>
@@ -26,7 +26,13 @@
   .cam .cap { margin-top: 8px; font-size: 12px; line-height: 1.35; }
   .cam .cap b { display: block; font-weight: 600; }
   .cam .cap span { color: #8a8a8a; }
-  .cam .cap span.dead { color: #ff8a8a; }
+
+  .weather { margin-top: 8px; padding: 8px; background: #161616; border-radius: 6px; display: flex; gap: 10px; align-items: center; border: 1px solid #262626; }
+  .weather img { width: 32px; height: 32px; flex-shrink: 0; }
+  .weather .txt { font-size: 11px; color: #ccc; line-height: 1.4; flex: 1; }
+  .weather .temp { font-size: 16px; font-weight: 700; color: #fff; display: inline-block; margin-right: 6px; }
+  .weather .meta { color: #777; font-size: 10px; margin-top: 2px; }
+
   #bar { position: absolute; top: 10px; right: 10px; z-index: 800; background: #0a0a0acc; color: #fff;
          font: 12px system-ui, sans-serif; padding: 6px 10px; border-radius: 6px; backdrop-filter: blur(4px); }
 </style>
@@ -35,7 +41,7 @@
 <div id="map"></div>
 <div id="bar">memuat…</div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.js"></script>
 <script>
   const map = L.map("map", { zoomControl: false, attributionControl: false }).setView([-2.5, 118], 5);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(map);
@@ -53,6 +59,57 @@
   const pinDead = L.divIcon({ html: '<div class="pin dead"></div>', className: "", iconSize: [10, 10], iconAnchor: [5, 5] });
 
   const bar = document.getElementById("bar");
+  const weatherCache = {};
+
+  async function getWeather(adm4) {
+    if (!adm4) return null;
+    if (weatherCache[adm4]) return weatherCache[adm4];
+    try {
+      const r = await fetch("https://api.bmkg.go.id/publik/prakiraan-cuaca?adm4=" + adm4, { headers: { "Accept": "application/json" } });
+      const j = await r.json();
+      const cur = j.data[0].cuaca.find(x => x.time_index === "3-4") || j.data[0].cuaca[0];
+      const out = {
+        t: cur.t,
+        hu: cur.hu,
+        ws: cur.ws,
+        wd: cur.wd,
+        desc: cur.weather_desc,
+        icon: cur.image,
+        lokasi: j.lokasi
+      };
+      weatherCache[adm4] = out;
+      return out;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function createWeatherBox(c) {
+    const box = document.createElement("div");
+    box.className = "weather";
+    const adm4 = c.w;
+    if (!adm4) {
+      box.innerHTML = '<div style="font-size:11px;color:#888;padding:4px">Cuaca BMKG tidak tersedia</div>';
+      return box;
+    }
+    box.innerHTML = '<div style="font-size:11px;color:#888;padding:4px">Memuat cuaca BMKG (adm4: ' + adm4 + ')…</div>';
+    getWeather(adm4).then(cur => {
+      if (!cur) {
+        box.innerHTML = '<div style="font-size:11px;color:#a88;padding:4px">Gagal memuat cuaca BMKG</div>';
+        return;
+      }
+      const lokName = (cur.lokasi.desa || cur.lokasi.kecamatan || cur.lokasi.kotkab || "");
+      box.innerHTML =
+        '<img src="' + cur.icon + '" alt="">' +
+        '<div class="txt">' +
+          '<div><span class="temp">' + cur.t + '°C</span><b>' + cur.desc + '</b></div>' +
+          '<div>Kelembapan ' + cur.hu + '% · Angin ' + cur.ws + ' km/j (' + cur.wd + ')</div>' +
+          '<div class="meta">BMKG Adm4: ' + lokName + ' (' + adm4 + ')</div>' +
+        '</div>';
+    });
+    return box;
+  }
+
   Promise.all([
     fetch("cams.json").then(r => r.json()),
     fetch("bandung.json").then(r => r.json()).catch(() => [])
@@ -64,21 +121,31 @@
       const src = (c.e && c.e !== "player.html?u=") ? c.e : "";
       const dead = c.dead === 1;
       if (dead) deadCount++;
-      const m = L.marker([c.la, c.lo], { icon: dead ? pinDead : pin, keyboard: false });
-      m.bindPopup(
-        '<div class="cam">' +
-        (dead
-          ? '<iframe src="about:blank" style="width:320px;height:180px;border:0;border-radius:4px;background:#111"></iframe>'
-          : '<iframe src="' + esc(src) + '" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>') +
-        '<div class="cap"><b>' + esc(c.n) + '</b><span>' + esc(c.r) +
-        (dead ? ' · stream mati' : '') + '</span></div></div>',
-        { maxWidth: 340, minWidth: 340, autoPanPadding: [30, 30] }
-      );
+
+      const m = L.marker([c.la, c.lo], { icon: dead ? pinDead : (c.source ? pinCity : pin), keyboard: false });
+
+      const pop = document.createElement("div");
+      pop.className = "cam";
+      if (dead) {
+        pop.innerHTML = '<iframe src="about:blank" style="width:320px;height:180px;border:0;border-radius:4px;background:#111"></iframe>';
+      } else {
+        pop.innerHTML = '<iframe src="' + esc(src) + '" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>';
+      }
+
+      const cap = document.createElement("div");
+      cap.className = "cap";
+      cap.innerHTML = '<b>' + esc(c.n) + '</b><span>' + esc(c.r) + (dead ? ' · stream mati' : '') + '</span>';
+      pop.appendChild(cap);
+
+      // Widget cuaca spesifik per titik berdasarkan adm4 (`c.w`)
+      pop.appendChild(createWeatherBox(c));
+
+      m.bindPopup(pop, { maxWidth: 340, minWidth: 340, autoPanPadding: [30, 30] });
       layers.push(m);
     }
     clusters.addLayers(layers);
     map.addLayer(clusters);
-    bar.textContent = layers.length + " kamera · " + deadCount + " stream mati";
+    bar.textContent = layers.length + " kamera · " + deadCount + " mati";
     window.__cams = layers.length;
   });
 </script>
