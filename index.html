@@ -244,7 +244,7 @@
 
   // (Fungsi cuaca CCTV dihapus)
 
-  Promise.all(["cams.json", "bandung.json", "banjarmasin.json"].map(f => fetch(f).then(r => r.json()).catch(() => [])))
+  Promise.all(["cams.json", "bandung.json", "banjarmasin.json", "serang.json", "bandungbarat.json", "pekalongan.json"].map(f => fetch(f).then(r => r.json()).catch(() => [])))
   .then(files => {
     const all = files.flat();
     const layers = [];

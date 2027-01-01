@@ -1,0 +1,248 @@
+[
+ {
+  "i": "serang-2",
+  "r": "Serang",
+  "n": "CCTV Ciceri 1",
+  "la": -6.12036,
+  "lo": 106.172103,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fciceri1.m3u8&n=CCTV+Ciceri+1",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/"
+ },
+ {
+  "i": "serang-5",
+  "r": "Serang",
+  "n": "CCTV Ciceri 2",
+  "la": -6.120326,
+  "lo": 106.171982,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fciceri2.m3u8&n=CCTV+Ciceri+2",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/"
+ },
+ {
+  "i": "serang-17",
+  "r": "Serang",
+  "n": "CCTV Ciracas Sepang",
+  "la": -6.127507,
+  "lo": 106.144213,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fsepang.m3u8&n=CCTV+Ciracas+Sepang",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/"
+ },
+ {
+  "i": "serang-52",
+  "r": "Serang",
+  "n": "CCTV Gerbang Tol Serang Timur",
+  "la": -6.117399,
+  "lo": 106.181823,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fserangtimur.m3u8&n=CCTV+Gerbang+Tol+Serang+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/"
+ },
+ {
+  "i": "serang-56",
+  "r": "Serang",
+  "n": "CCTV Jembatan Bogeg 1",
+  "la": -6.131214,
+  "lo": 106.201043,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2FJembatanbogeg1.m3u8&n=CCTV+Jembatan+Bogeg+1",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/"
+ },
+ {
+  "i": "serang-57",
+  "r": "Serang",
+  "n": "CCTV Jembatan Bogeg 2",
+  "la": -6.131207,
+  "lo": 106.201296,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2FJembatanbogeg2.m3u8&n=CCTV+Jembatan+Bogeg+2",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/"
+ },
+ {
+  "i": "serang-4",
+  "r": "Serang",
+  "n": "CCTV Kaligandu",
+  "la": -6.107663,
+  "lo": 106.175107,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fkaligandu.m3u8&n=CCTV+Kaligandu",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/"
+ },
+ {
+  "i": "serang-72",
+  "r": "Serang",
+  "n": "CCTV P3 Royal Baroe 01",
+  "la": -6.11355,
+  "lo": 106.155452,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fp3royalbaroe01.m3u8&n=CCTV+P3+Royal+Baroe+01",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-70",
+  "r": "Serang",
+  "n": "CCTV P3 Royal Baroe 02",
+  "la": -6.113731,
+  "lo": 106.15535,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fp3royalbaroe02.m3u8&n=CCTV+P3+Royal+Baroe+02",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-71",
+  "r": "Serang",
+  "n": "CCTV P3 Royal Baroe 03",
+  "la": -6.11353,
+  "lo": 106.155324,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fp3royalbaroe03.m3u8&n=CCTV+P3+Royal+Baroe+03",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-65",
+  "r": "Serang",
+  "n": "CCTV P3 Taman Sari",
+  "la": -6.114117,
+  "lo": 106.158945,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fp3tamansari.m3u8&n=CCTV+P3+Taman+Sari",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-62",
+  "r": "Serang",
+  "n": "CCTV P4 Taman Sari",
+  "la": -6.113951,
+  "lo": 106.157968,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fp4tamansari.m3u8&n=CCTV+P4+Taman+Sari",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-75",
+  "r": "Serang",
+  "n": "CCTV Pocis 01",
+  "la": -6.113278,
+  "lo": 106.153709,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fpocis01.m3u8&n=CCTV+Pocis+01",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-74",
+  "r": "Serang",
+  "n": "CCTV Pocis 02",
+  "la": -6.113209,
+  "lo": 106.153875,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fpocis02.m3u8&n=CCTV+Pocis+02",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-73",
+  "r": "Serang",
+  "n": "CCTV Royal Baroe 01",
+  "la": -6.113203,
+  "lo": 106.154009,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Froyal01.m3u8&n=CCTV+Royal+Baroe+01",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-69",
+  "r": "Serang",
+  "n": "CCTV Royal Baroe 02",
+  "la": -6.113727,
+  "lo": 106.156075,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Froyalbaroe02.m3u8&n=CCTV+Royal+Baroe+02",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-68",
+  "r": "Serang",
+  "n": "CCTV Royal Baroe 03",
+  "la": -6.113738,
+  "lo": 106.156166,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Froyalbaroe03.m3u8&n=CCTV+Royal+Baroe+03",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-66",
+  "r": "Serang",
+  "n": "CCTV Royal Baroe 04",
+  "la": -6.113826,
+  "lo": 106.156874,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Froyalbaroe04.m3u8&n=CCTV+Royal+Baroe+04",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-67",
+  "r": "Serang",
+  "n": "CCTV Royal Baroe 05",
+  "la": -6.113866,
+  "lo": 106.15703,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Froyalbaroe05.m3u8&n=CCTV+Royal+Baroe+05",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-64",
+  "r": "Serang",
+  "n": "CCTV Stasiun Kota Serang",
+  "la": -6.11243,
+  "lo": 106.158338,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fstasiunkotser.m3u8&n=CCTV+Stasiun+Kota+Serang",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-60",
+  "r": "Serang",
+  "n": "CCTV Taman Sari 01",
+  "la": -6.113993,
+  "lo": 106.158735,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Ftamansari01.m3u8&n=CCTV+Taman+Sari+01",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-61",
+  "r": "Serang",
+  "n": "CCTV Taman Sari 02",
+  "la": -6.113955,
+  "lo": 106.158108,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Ftamansari02.m3u8&n=CCTV+Taman+Sari+02",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "serang-7",
+  "r": "Serang",
+  "n": "CCTV Terminal Banten Lama",
+  "la": -6.040596,
+  "lo": 106.157211,
+  "e": "player.html?u=https%3A%2F%2Fstream.serangkota.go.id%2FLiveApp%2Fstreams%2Fterminalbantenlama.m3u8&n=CCTV+Terminal+Banten+Lama",
+  "p": "m3u8",
+  "source": "https://cctv.serangkota.go.id/",
+  "dead": 1
+ }
+]

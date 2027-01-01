@@ -23,16 +23,20 @@
   // m3u8 banyak yang tanpa header CORS -> semua stream lewat Worker proxy
   const PROXY = "https://pantau-distrik-proxy.staff-helix.workers.dev/";
   const lewatProxy = s => { try { const x = new URL(s); return PROXY + x.host + x.pathname + x.search; } catch { return s; } };
+  // sebagian host (WAF) menolak IP Cloudflare -> coba proxy dulu, kalau gagal pakai URL asli
+  const siap = async s => { const p = lewatProxy(s); try { if ((await fetch(p)).ok) return p; } catch {} return s; };
   const v = document.getElementById("v"), msg = document.getElementById("msg");
   const fail = () => { v.style.display = "none"; msg.style.display = "flex"; };
   if (!u) fail();
-  else if (window.Hls && Hls.isSupported()) {
-    const h = new Hls({ enableWorker: false });
-    h.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) fail(); });
-    h.attachMedia(v); h.loadSource(lewatProxy(u));
-  } else if (v.canPlayType("application/vnd.apple.mpegurl")) {
-    v.src = lewatProxy(u); v.play().catch(fail); v.onerror = fail;
-  } else fail();
+  else siap(u).then(src => {
+    if (window.Hls && Hls.isSupported()) {
+      const h = new Hls({ enableWorker: false });
+      h.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) fail(); });
+      h.attachMedia(v); h.loadSource(src);
+    } else if (v.canPlayType("application/vnd.apple.mpegurl")) {
+      v.src = src; v.play().catch(fail); v.onerror = fail;
+    } else fail();
+  });
 </script>
 </body>
 </html>

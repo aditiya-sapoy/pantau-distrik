@@ -1,0 +1,542 @@
+[
+ {
+  "i": "pekalongan-089e9315-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Dr. Cipto PTZ",
+  "la": -6.8897,
+  "lo": 109.678,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F089e9315-6dd5-4d33-a8eb-cd9b164cff32%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Dr.+Cipto+PTZ",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-089e9315-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Matahari",
+  "la": -6.889739,
+  "lo": 109.677091,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F089e9315-6dd5-4d33-a8eb-cd9b164cff32%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Matahari",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-089e9315-2",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Sorogenen PTZ",
+  "la": -6.886174,
+  "lo": 109.678406,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F089e9315-6dd5-4d33-a8eb-cd9b164cff32%2Fchannel%2F2%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Sorogenen+PTZ",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-089e9315-3",
+  "r": "Pekalongan",
+  "n": "ATCS Sorogenen Selatan",
+  "la": -6.88656,
+  "lo": 109.678364,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F089e9315-6dd5-4d33-a8eb-cd9b164cff32%2Fchannel%2F3%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Sorogenen+Selatan",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-089e9315-4",
+  "r": "Pekalongan",
+  "n": "ATCS Sorogenen Utara",
+  "la": -6.885932,
+  "lo": 109.67845,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F089e9315-6dd5-4d33-a8eb-cd9b164cff32%2Fchannel%2F4%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Sorogenen+Utara",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-0b2a0c4c-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Terminal Barat",
+  "la": -6.903894,
+  "lo": 109.700163,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F0b2a0c4c-fb26-4318-bbeb-86d6bcdf2fa3%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Terminal+Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-0b2a0c4c-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Terminal Timur",
+  "la": -6.903995,
+  "lo": 109.701729,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F0b2a0c4c-fb26-4318-bbeb-86d6bcdf2fa3%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Terminal+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-204f7718-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Grosir Setono PTZ",
+  "la": -6.902975,
+  "lo": 109.690038,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F204f7718-e20c-4229-8ebc-3c5b7470febb%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Grosir+Setono+PTZ",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-204f7718-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Ahmad Yani PTZ",
+  "la": -6.90199,
+  "lo": 109.683868,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F204f7718-e20c-4229-8ebc-3c5b7470febb%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Ahmad+Yani+PTZ",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-204f7718-2",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Ahmad Yani Barat",
+  "la": -6.901926,
+  "lo": 109.683533,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F204f7718-e20c-4229-8ebc-3c5b7470febb%2Fchannel%2F2%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Ahmad+Yani+Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-204f7718-3",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Grosir Setono Barat",
+  "la": -6.902923,
+  "lo": 109.689873,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F204f7718-e20c-4229-8ebc-3c5b7470febb%2Fchannel%2F3%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Grosir+Setono+Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-204f7718-4",
+  "r": "Pekalongan",
+  "n": "ATCS Setono Counting Arah Timur",
+  "la": -6.903037,
+  "lo": 109.690182,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F204f7718-e20c-4229-8ebc-3c5b7470febb%2Fchannel%2F4%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Setono+Counting+Arah+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-204f7718-5",
+  "r": "Pekalongan",
+  "n": "ATCS Ahmad Yani Utara",
+  "la": -6.901874,
+  "lo": 109.683435,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F204f7718-e20c-4229-8ebc-3c5b7470febb%2Fchannel%2F5%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Ahmad+Yani+Utara",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-20f63cfc-0",
+  "r": "Pekalongan",
+  "n": "Halaman Kelurahan Podosugih",
+  "la": -6.894944,
+  "lo": 109.664704,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F20f63cfc-3f39-440f-b604-4d356da5315d%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=Halaman+Kelurahan+Podosugih",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-29695ac1-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Alun Alun PTZ",
+  "la": -6.88957,
+  "lo": 109.675763,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F29695ac1-a735-4124-9a3d-1fd7361f9d8d%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Alun+Alun+PTZ",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-29695ac1-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Alun Alun Barat",
+  "la": -6.889419,
+  "lo": 109.675771,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F29695ac1-a735-4124-9a3d-1fd7361f9d8d%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Alun+Alun+Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-390c6bc2-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Posis Barat",
+  "la": -6.901457,
+  "lo": 109.680282,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F390c6bc2-f6eb-46f6-be5a-a7bd6651d110%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Posis+Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-390c6bc2-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Posis Utara",
+  "la": -6.901313,
+  "lo": 109.680446,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F390c6bc2-f6eb-46f6-be5a-a7bd6651d110%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Posis+Utara",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-390c6bc2-2",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Posis Timur",
+  "la": -6.901486,
+  "lo": 109.680511,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F390c6bc2-f6eb-46f6-be5a-a7bd6651d110%2Fchannel%2F2%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Posis+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-390c6bc2-3",
+  "r": "Pekalongan",
+  "n": "ATCS Polsek Selatan (Posis Selatan)",
+  "la": -6.901419,
+  "lo": 109.6804,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F390c6bc2-f6eb-46f6-be5a-a7bd6651d110%2Fchannel%2F3%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Polsek+Selatan+%28Posis+Selatan%29",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-442c3e59-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Grogolan PTZ",
+  "la": -6.901445,
+  "lo": 109.678864,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F442c3e59-0bcc-4651-a6b9-700b7b4f7218%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Grogolan+PTZ",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-442c3e59-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Grogolan Timur",
+  "la": -6.901274,
+  "lo": 109.679079,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F442c3e59-0bcc-4651-a6b9-700b7b4f7218%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Grogolan+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-442c3e59-2",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Grogolan Utara",
+  "la": -6.9011,
+  "lo": 109.678954,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F442c3e59-0bcc-4651-a6b9-700b7b4f7218%2Fchannel%2F2%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Grogolan+Utara",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-442c3e59-3",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Grogolan Barat",
+  "la": -6.901205,
+  "lo": 109.67865,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F442c3e59-0bcc-4651-a6b9-700b7b4f7218%2Fchannel%2F3%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Grogolan+Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-442c3e59-4",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Grogolan Utara 2",
+  "la": -6.900971,
+  "lo": 109.678971,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F442c3e59-0bcc-4651-a6b9-700b7b4f7218%2Fchannel%2F4%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Grogolan+Utara+2",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-4ddb8484-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Gambaran PTZ",
+  "la": -6.884588,
+  "lo": 109.670355,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F4ddb8484-2231-4450-9d91-30021a9d94e5%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Gambaran+PTZ",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-4ddb8484-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Polsek Timur",
+  "la": -6.885776,
+  "lo": 109.675477,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F4ddb8484-2231-4450-9d91-30021a9d94e5%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Polsek+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-4ddb8484-3",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang THR PTZ",
+  "la": -6.888515,
+  "lo": 109.668311,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F4ddb8484-2231-4450-9d91-30021a9d94e5%2Fchannel%2F3%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+THR+PTZ",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-4ddb8484-4",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang THR Selatan",
+  "la": -6.888666,
+  "lo": 109.668256,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F4ddb8484-2231-4450-9d91-30021a9d94e5%2Fchannel%2F4%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+THR+Selatan",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-4e2ab579-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Tirto Barat",
+  "la": -6.89,
+  "lo": 109.648926,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F4e2ab579-c9b3-4bea-a24d-12c8f84f57cc%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Tirto+Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-4e2ab579-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Tirto Timur",
+  "la": -6.889968,
+  "lo": 109.649441,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F4e2ab579-c9b3-4bea-a24d-12c8f84f57cc%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Tirto+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-4e2ab579-2",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Tirto Selatan",
+  "la": -6.890433,
+  "lo": 109.649153,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F4e2ab579-c9b3-4bea-a24d-12c8f84f57cc%2Fchannel%2F2%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Tirto+Selatan",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-504ddc51-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Darma Bakti Timur",
+  "la": -6.901145,
+  "lo": 109.673917,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F504ddc51-6bb8-4355-a6b3-e1fc4b8e3e8d%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Darma+Bakti+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-504ddc51-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Darma Bakti Bakti Barat",
+  "la": -6.901061,
+  "lo": 109.673548,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F504ddc51-6bb8-4355-a6b3-e1fc4b8e3e8d%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Darma+Bakti+Bakti+Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-504ddc51-2",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Darma Bakti Selatan",
+  "la": -6.901357,
+  "lo": 109.673743,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F504ddc51-6bb8-4355-a6b3-e1fc4b8e3e8d%2Fchannel%2F2%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Darma+Bakti+Selatan",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-6897f2a2-0",
+  "r": "Pekalongan",
+  "n": "Jalan Kurinci Podosugih",
+  "la": -6.894216,
+  "lo": 109.66497,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F6897f2a2-50eb-4a27-a9fc-37625100f54c%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=Jalan+Kurinci+Podosugih",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-69518725-0",
+  "r": "Pekalongan",
+  "n": "Pertigaan Podosugih Utara",
+  "la": -6.8948,
+  "lo": 109.664752,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2F69518725-7264-4b56-a685-7dbddf7cd039%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=Pertigaan+Podosugih+Utara",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-a23d134a-0",
+  "r": "Pekalongan",
+  "n": "ATCS Ponolawen PTZ",
+  "la": -6.898416,
+  "lo": 109.665246,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fa23d134a-18c6-4629-8df4-fe9b9777bac5%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Ponolawen+PTZ",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-a23d134a-1",
+  "r": "Pekalongan",
+  "n": "ATCS Ponolawen Timur",
+  "la": -6.898267,
+  "lo": 109.665514,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fa23d134a-18c6-4629-8df4-fe9b9777bac5%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Ponolawen+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-a23d134a-2",
+  "r": "Pekalongan",
+  "n": "ATCS Ponolawen Utara",
+  "la": -6.898094,
+  "lo": 109.66534,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fa23d134a-18c6-4629-8df4-fe9b9777bac5%2Fchannel%2F2%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Ponolawen+Utara",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-a561e384-0",
+  "r": "Pekalongan",
+  "n": "ATCS Jl. Mansyur SMA Muhammadiyah-Barat",
+  "la": -6.895472,
+  "lo": 109.666009,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fa561e384-c065-41f6-84fa-32ec581f133f%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Jl.+Mansyur+SMA+Muhammadiyah-Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-a561e384-2",
+  "r": "Pekalongan",
+  "n": "ATCS Jl. Mansyur-SMA Muhammadiyah-Timur",
+  "la": -6.895541,
+  "lo": 109.666251,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fa561e384-c065-41f6-84fa-32ec581f133f%2Fchannel%2F2%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Jl.+Mansyur-SMA+Muhammadiyah-Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-a561e384-3",
+  "r": "Pekalongan",
+  "n": "ATCS Jl. Mansyur SMA Muhammadiyah-Selatan",
+  "la": -6.895634,
+  "lo": 109.66613,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fa561e384-c065-41f6-84fa-32ec581f133f%2Fchannel%2F3%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Jl.+Mansyur+SMA+Muhammadiyah-Selatan",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-aae9126d-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Stasiun KA PTZ",
+  "la": -6.889042,
+  "lo": 109.664613,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Faae9126d-8149-40e7-9cf2-df7d1a2cbfab%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Stasiun+KA+PTZ",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-aae9126d-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Stasiun KA Timur",
+  "la": -6.889015,
+  "lo": 109.664809,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Faae9126d-8149-40e7-9cf2-df7d1a2cbfab%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Stasiun+KA+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-aae9126d-3",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Stasiun KA Utara",
+  "la": -6.8888,
+  "lo": 109.664801,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Faae9126d-8149-40e7-9cf2-df7d1a2cbfab%2Fchannel%2F3%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Stasiun+KA+Utara",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-aae9126d-4",
+  "r": "Pekalongan",
+  "n": "ATCS Pajak Timur",
+  "la": -6.887551,
+  "lo": 109.667679,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Faae9126d-8149-40e7-9cf2-df7d1a2cbfab%2Fchannel%2F4%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Pajak+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-aae9126d-5",
+  "r": "Pekalongan",
+  "n": "ATCS Pajak Barat",
+  "la": -6.887685,
+  "lo": 109.66738,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Faae9126d-8149-40e7-9cf2-df7d1a2cbfab%2Fchannel%2F5%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Pajak+Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-b05ef4db-0",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Pusri Timur",
+  "la": -6.889311,
+  "lo": 109.660041,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fb05ef4db-a7a7-4622-8b64-fd0085dabe4a%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Pusri+Timur",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-b05ef4db-1",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Pusri Selatan",
+  "la": -6.889592,
+  "lo": 109.65979,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fb05ef4db-a7a7-4622-8b64-fd0085dabe4a%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Pusri+Selatan",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-b05ef4db-2",
+  "r": "Pekalongan",
+  "n": "ATCS Simpang Pusri Barat",
+  "la": -6.889325,
+  "lo": 109.659412,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fb05ef4db-a7a7-4622-8b64-fd0085dabe4a%2Fchannel%2F2%2Fhls%2Flive%2Findex.m3u8&n=ATCS+Simpang+Pusri+Barat",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-c285d807-0",
+  "r": "Pekalongan",
+  "n": "Perempatan Kominfo 1",
+  "la": -6.89606,
+  "lo": 109.662966,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fc285d807-d19f-4dc0-83dc-b1932677fded%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=Perempatan+Kominfo+1",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-c285d807-1",
+  "r": "Pekalongan",
+  "n": "Perempatan Kominfo 2",
+  "la": -6.895997,
+  "lo": 109.662859,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fc285d807-d19f-4dc0-83dc-b1932677fded%2Fchannel%2F1%2Fhls%2Flive%2Findex.m3u8&n=Perempatan+Kominfo+2",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ },
+ {
+  "i": "pekalongan-ec93a215-0",
+  "r": "Pekalongan",
+  "n": "Kecamatan Pekalongan Selatan",
+  "la": -6.927785,
+  "lo": 109.679704,
+  "e": "player.html?u=https%3A%2F%2Fcctv.pekalongankota.go.id%2Fstream%2Fec93a215-5852-4ae5-944e-8a6ec558e5e9%2Fchannel%2F0%2Fhls%2Flive%2Findex.m3u8&n=Kecamatan+Pekalongan+Selatan",
+  "p": "m3u8",
+  "source": "https://cctv.pekalongankota.go.id/"
+ }
+]

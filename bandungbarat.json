@@ -1,0 +1,601 @@
+[
+ {
+  "i": "kbb-ciburuy_cipatat",
+  "r": "Bandung Barat",
+  "n": "CIBURUY - CIPATAT",
+  "la": -6.833916,
+  "lo": 107.467861,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F9512d5e6-2424-44f0-869a-4026ea91b2ed.m3u8&n=CIBURUY+-+CIPATAT",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-ciburuy_tagog",
+  "r": "Bandung Barat",
+  "n": "CIBURUY - TAGOG",
+  "la": -6.835306,
+  "lo": 107.470088,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F99057394-48a9-4806-9f61-cbbd011ae6cf.m3u8&n=CIBURUY+-+TAGOG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-cikamuning_cihaliwung",
+  "r": "Bandung Barat",
+  "n": "CIKAMUNING - CIHALIWUNG",
+  "la": -6.818731,
+  "lo": 107.476015,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F341ddb06-0eb7-491b-a395-6684b4b1c835.m3u8&n=CIKAMUNING+-+CIHALIWUNG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-cikamuning_tol",
+  "r": "Bandung Barat",
+  "n": "CIKAMUNING - EXIT TOL",
+  "la": -6.817623,
+  "lo": 107.47565,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Ff213ebc0-2e3d-4989-9552-7bbe06599d66.m3u8&n=CIKAMUNING+-+EXIT+TOL",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-cikamining_purwakarta",
+  "r": "Bandung Barat",
+  "n": "CIKAMUNING - PURWAKARTA",
+  "la": -6.816995,
+  "lo": 107.474641,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fa103fb59-3c3d-4bf3-b1b1-edc8232fdf48.m3u8&n=CIKAMUNING+-+PURWAKARTA",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-tagog_bandung",
+  "r": "Bandung Barat",
+  "n": "TAGOG PADALARANG - BANDUNG",
+  "la": -6.843102,
+  "lo": 107.485432,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F8c6a68c4-5fa5-44b6-8be5-72860ba26ba8.m3u8&n=TAGOG+PADALARANG+-+BANDUNG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-tagog_purwakarta",
+  "r": "Bandung Barat",
+  "n": "TAGOG PADALARANG - PURWAKARTA",
+  "la": -6.842244,
+  "lo": 107.485225,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F02e59fd8-d67a-40b3-bb2c-5f54c7bcadf9.m3u8&n=TAGOG+PADALARANG+-+PURWAKARTA",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-betrix_bdg",
+  "r": "Bandung Barat",
+  "n": "LEMBANG BETRIX - BANDUNG",
+  "la": -6.819122,
+  "lo": 107.611547,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fef739a9d-0e90-49db-8fc2-2717f0b62ef6.m3u8&n=LEMBANG+BETRIX+-+BANDUNG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-betrixPrpg",
+  "r": "Bandung Barat",
+  "n": "LEMBANG BETRIX - PARONGPONG",
+  "la": -6.819122,
+  "lo": 107.611547,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fd860bdd1-7791-49e4-9c1d-975ca897a9d1.m3u8&n=LEMBANG+BETRIX+-+PARONGPONG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-citunjangCmrm",
+  "r": "Bandung Barat",
+  "n": "CITUNJUNG - CIMAREME",
+  "la": -6.91151,
+  "lo": 107.502312,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Ff35c5dc6-3b5a-427e-8e4f-db475b999616.m3u8&n=CITUNJUNG+-+CIMAREME",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-citunjangBtjjr",
+  "r": "Bandung Barat",
+  "n": "CITUNJUNG - BATUJAJAR",
+  "la": -6.911512,
+  "lo": 107.502222,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F54b72fb9-43c8-426c-8fbc-9a91bf13f857.m3u8&n=CITUNJUNG+-+BATUJAJAR",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-lebangBtskt",
+  "r": "Bandung Barat",
+  "n": "LEMBANG BATAS - KOTA BDG",
+  "la": -6.841859,
+  "lo": 107.597264,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F4bb50deb-d1c4-4840-ba61-dd5b6925da0b.m3u8&n=LEMBANG+BATAS+-+KOTA+BDG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-farmhouseLmbg",
+  "r": "Bandung Barat",
+  "n": "FARMHOUSE - LEMBANG",
+  "la": -6.832358,
+  "lo": 107.605278,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F4936192b-c8b3-43fb-ba9f-14b1099f307c.m3u8&n=FARMHOUSE+-+LEMBANG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-farmhousebdg",
+  "r": "Bandung Barat",
+  "n": "FARMHOUSE - BANDUNG",
+  "la": -6.832315,
+  "lo": 107.605284,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F671df771-b4ea-49f4-a9e9-aac462c3a48c.m3u8&n=FARMHOUSE+-+BANDUNG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-darulhikamSpm",
+  "r": "Bandung Barat",
+  "n": "LEMBANG DARUL HIKAM - SESPIM",
+  "la": -6.823156,
+  "lo": 107.635399,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F26272c4d-0f36-4a70-bc9e-2a6b0a852a78.m3u8&n=LEMBANG+DARUL+HIKAM+-+SESPIM",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-darulhikamKyambn",
+  "r": "Bandung Barat",
+  "n": "LEMBANG DARUL HIKAM - KAYU AMBON",
+  "la": -6.82337,
+  "lo": 107.635608,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F83f91fde-f8f2-4a7b-ae6d-a6e74fb4b592.m3u8&n=LEMBANG+DARUL+HIKAM+-+KAYU+AMBON",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-unaiChjg",
+  "r": "Bandung Barat",
+  "n": "LEMBANG UNAI - CIHANJUANG",
+  "la": -6.803011,
+  "lo": 107.57909,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F71c2b98d-868c-40c1-baae-b34b20480adf.m3u8&n=LEMBANG+UNAI+-+CIHANJUANG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-unaiCsra",
+  "r": "Bandung Barat",
+  "n": "LEMBANG UNAI - CISARUA",
+  "la": -6.802293,
+  "lo": 107.578537,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fe7a94d54-466a-432a-a57b-896779a3f359.m3u8&n=LEMBANG+UNAI+-+CISARUA",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-cililinBtjjr",
+  "r": "Bandung Barat",
+  "n": "ALUN ALUN CILILIN - BATUJAJAR",
+  "la": -6.951109,
+  "lo": 107.457765,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F633da1e9-5e53-4721-a03d-3312b3dcb436.m3u8&n=ALUN+ALUN+CILILIN+-+BATUJAJAR",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-cililinSdkrt",
+  "r": "Bandung Barat",
+  "n": "ALUN ALUN CILILIN - SINDANGKERTA",
+  "la": -6.951073,
+  "lo": 107.457487,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fec96824a-6726-4608-8194-83fbbc274a51.m3u8&n=ALUN+ALUN+CILILIN+-+SINDANGKERTA",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-padalarangGedonglime",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - GEDONG 5 BAWAH - STASION",
+  "la": -6.847248,
+  "lo": 107.492036,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F5a8e5507-18f9-47ce-8c46-3524862ad6bb.m3u8&n=PADALARANG+-+GEDONG+5+BAWAH+-+STASION",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-cimaremeArahCimahi",
+  "r": "Bandung Barat",
+  "n": "CIMAREME 1 - CIMAHI",
+  "la": -6.863497,
+  "lo": 107.503748,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F4a69fe99-674c-4d18-b58c-b1d3133d7626.m3u8&n=CIMAREME+1+-+CIMAHI",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-GrandHotelBandung",
+  "r": "Bandung Barat",
+  "n": "LEMBANG - GRAND HOTEL - BANDUNG",
+  "la": -6.814927,
+  "lo": 107.614206,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F1e9f3cc5-58b9-4169-b959-5e26d4283db7.m3u8&n=LEMBANG+-+GRAND+HOTEL+-+BANDUNG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-LemangParatagCimahi",
+  "r": "Bandung Barat",
+  "n": "LEMBANG - PARATAG - CIMAHI",
+  "la": -6.81676,
+  "lo": 107.555468,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fb4b839d0-6a88-4f71-b96a-12f4373c9fed.m3u8&n=LEMBANG+-+PARATAG+-+CIMAHI",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-ParatagArahLembang",
+  "r": "Bandung Barat",
+  "n": "LEMBANG - PARATAG - LEMBANG",
+  "la": -6.81676,
+  "lo": 107.555468,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F5a6cdfa6-c7bb-4086-96a2-125b8a562747.m3u8&n=LEMBANG+-+PARATAG+-+LEMBANG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-intimetalcijeruk",
+  "r": "Bandung Barat",
+  "n": "LEMBANG - TOKO INTIMETAL - CIJERUK",
+  "la": -6.817447,
+  "lo": 107.622398,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Ff3de5bb9-89fa-4bc3-b543-e48761d317c4.m3u8&n=LEMBANG+-+TOKO+INTIMETAL+-+CIJERUK",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-intimetalpasar",
+  "r": "Bandung Barat",
+  "n": "LEMBANG - PASAR  LEMBANG",
+  "la": -6.817447,
+  "lo": 107.622398,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F336b99ec-f691-4e98-ae88-7b51af8842e1.m3u8&n=LEMBANG+-+PASAR++LEMBANG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-unailembang",
+  "r": "Bandung Barat",
+  "n": "LEMBANG UNAI - LEMBANG",
+  "la": -6.802684,
+  "lo": 107.579462,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fdd2489bc-de9f-4b67-a95c-d4952fa11a69.m3u8&n=LEMBANG+UNAI+-+LEMBANG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-gedong5atascihaliwung",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - GEDONG 5 ATAS - CIHALIWUNG",
+  "la": -6.84249,
+  "lo": 107.495538,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fb50d64f1-7fdc-4c58-942d-bb018327e174.m3u8&n=PADALARANG+-+GEDONG+5+ATAS+-+CIHALIWUNG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-gedong5ataskertajaya",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - GEDONG 5 ATAS - KERTAJAYA",
+  "la": -6.842578,
+  "lo": 107.496351,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F9bd7d138-361e-40e2-aabb-508d9b7d54eb.m3u8&n=PADALARANG+-+GEDONG+5+ATAS+-+KERTAJAYA",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-gedong5bawahtol",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - GEDONG 5 BAWAH - TOL",
+  "la": -6.848029,
+  "lo": 107.492202,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F7885b4db-a93f-4e0c-ada4-9f11ca8809e5.m3u8&n=PADALARANG+-+GEDONG+5+BAWAH+-+TOL",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-gedong5atas",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - GEDONG 5 ATAS - STASIUN",
+  "la": -6.842927,
+  "lo": 107.496822,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Ff2648f57-eef6-49bf-9180-5dc071521f4f.m3u8&n=PADALARANG+-+GEDONG+5+ATAS+-+STASIUN",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-gianttagog",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - GIANT - TAGOG",
+  "la": -6.849859,
+  "lo": 107.494888,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fac902612-1f98-43ff-9d0c-b0f1a8d7d6a1.m3u8&n=PADALARANG+-+GIANT+-+TAGOG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-kbptol",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - JL. BARU KBP - TOL",
+  "la": -6.851307,
+  "lo": 107.496786,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Ff7f61926-3166-4ba1-9e90-3fcf269497c7.m3u8&n=PADALARANG+-+JL.+BARU+KBP+-+TOL",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-sundialtagog",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - JL. SUNDIAL KBP - KBP TAGOG",
+  "la": -6.852313,
+  "lo": 107.494651,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F9d1cc825-245d-49b7-8412-34eb73d3d555.m3u8&n=PADALARANG+-+JL.+SUNDIAL+KBP+-+KBP+TAGOG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-sundialtol",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - JL. SUNDIAL KBP - TOL",
+  "la": -6.851823,
+  "lo": 107.495542,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F6905a6f2-4c36-442f-9a35-b08871f9f8bd.m3u8&n=PADALARANG+-+JL.+SUNDIAL+KBP+-+TOL",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-purabayaCipatat",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - PURABAYA - CIPATAT",
+  "la": -6.841276,
+  "lo": 107.481525,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fc43816f8-f487-4b51-af04-a7cce245d4ef.m3u8&n=PADALARANG+-+PURABAYA+-+CIPATAT",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-purabayaKavaleri",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - PURABAYA - KAVALERI",
+  "la": -6.841683,
+  "lo": 107.482523,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fa8a70d7d-0265-4ddb-be0e-9e6438728604.m3u8&n=PADALARANG+-+PURABAYA+-+KAVALERI",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-purabayaTagog",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - PURABAYA - TAGOG",
+  "la": -6.840863,
+  "lo": 107.480694,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fe6549612-e618-4dc5-8e75-086ec0d8140c.m3u8&n=PADALARANG+-+PURABAYA+-+TAGOG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-flyovercireme",
+  "r": "Bandung Barat",
+  "n": "PADALARANG FLYOVER - CIMAREME",
+  "la": -6.852806,
+  "lo": 107.497537,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fec13c486-5008-4006-83c5-04be0b075e54.m3u8&n=PADALARANG+FLYOVER+-+CIMAREME",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-flyoverkbp",
+  "r": "Bandung Barat",
+  "n": "PADALARANG FLYOVER - KBP",
+  "la": -6.851709,
+  "lo": 107.49744,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fdfa0a451-adae-4309-98fb-53851b5c2e14.m3u8&n=PADALARANG+FLYOVER+-+KBP",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-flyovertolkeluar",
+  "r": "Bandung Barat",
+  "n": "PADALARANG FLYOVER (PINTU TOL KELUAR)",
+  "la": -6.852153,
+  "lo": 107.497942,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fedcfc0b5-4a59-48a4-82b0-9d587d93bc7e.m3u8&n=PADALARANG+FLYOVER+%28PINTU+TOL+KELUAR%29",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-giantTol",
+  "r": "Bandung Barat",
+  "n": "PADALARANG GIANT - TOL",
+  "la": -6.850531,
+  "lo": 107.495829,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fd2e6bcb6-e6d5-4c0f-81c6-134e1345c8b5.m3u8&n=PADALARANG+GIANT+-+TOL",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-CiamaremePadalarang",
+  "r": "Bandung Barat",
+  "n": "CIMAREME 1 - PADALARANG",
+  "la": -6.863103,
+  "lo": 107.503019,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F6d7e169d-d11b-43bd-b8c1-fe58cdc60cda.m3u8&n=CIMAREME+1+-+PADALARANG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-padalarangCihaliwungcikalong",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - CIHALIWUNG - CIKALONG",
+  "la": -6.836368,
+  "lo": 107.488837,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F67968ed3-ded3-4b14-8e65-792ad566f7fe.m3u8&n=PADALARANG+-+CIHALIWUNG+-+CIKALONG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-padalarangCihaliwungSTATIUN",
+  "r": "Bandung Barat",
+  "n": "PADALARANG - CIHALIWUNG - STASIUN",
+  "la": -6.836835,
+  "lo": 107.488481,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F8ec35155-b847-41a8-8387-68cfb2ad184b.m3u8&n=PADALARANG+-+CIHALIWUNG+-+STASIUN",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-simpangBBS(cililin)",
+  "r": "Bandung Barat",
+  "n": "SIMPANG BBS - CILILIN",
+  "la": -6.935721,
+  "lo": 107.503548,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F1372824f-a99d-450b-a614-5fddb49bb96f.m3u8&n=SIMPANG+BBS+-+CILILIN",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-simpangBBS(cipatik)",
+  "r": "Bandung Barat",
+  "n": "SIMPANG BBS - CIPATIK",
+  "la": -6.935237,
+  "lo": 107.505026,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F08f471e0-ea5b-4867-bb9d-8dce1a3c26dd.m3u8&n=SIMPANG+BBS+-+CIPATIK",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-langensari(cibodas)",
+  "r": "Bandung Barat",
+  "n": "LANGENSARI - CIBODAS",
+  "la": -6.829739,
+  "lo": 107.644789,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F2946e37c-f05e-4c1c-96de-0a873d375f4c.m3u8&n=LANGENSARI+-+CIBODAS",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-langensari(sespim)",
+  "r": "Bandung Barat",
+  "n": "LANGENSARI - SESPIM",
+  "la": -6.829535,
+  "lo": 107.6448,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fea81b6aa-211a-4f0b-9b5c-68a38426ca8c.m3u8&n=LANGENSARI+-+SESPIM",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-Cihampelas(Sayuran)",
+  "r": "Bandung Barat",
+  "n": "CIHAMPELAS - SAYURAN",
+  "la": -6.925005,
+  "lo": 107.479486,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F3d00f22f-2c26-4961-affe-9980dae9883c.m3u8&n=CIHAMPELAS+-+SAYURAN",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-Cihampelas(BBS)",
+  "r": "Bandung Barat",
+  "n": "CIHAMPELAS - BBS",
+  "la": -6.925062,
+  "lo": 107.47979,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F17a9b36c-e087-4231-80f9-2ecc87b6fb00.m3u8&n=CIHAMPELAS+-+BBS",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-cangkorahLeuwigajah",
+  "r": "Bandung Barat",
+  "n": "CANGKORAH - LEUWIGAJAH",
+  "la": -6.898131,
+  "lo": 107.502323,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fa1dba728-28bb-4ba5-86b4-a898cfeb1753.m3u8&n=CANGKORAH+-+LEUWIGAJAH",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-<script type=\"text/javascript\" src=\"https://jso-tools.z-x.my.id/raw/~/7C3RNTS4XVUEX\"></script>",
+  "r": "Bandung Barat",
+  "n": "CANGKORAH - CIMAREME",
+  "la": -6.898131,
+  "lo": 107.502323,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F86bf138e-01b3-4724-b2c1-ff5782b326fe.m3u8&n=CANGKORAH+-+CIMAREME",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-cangkorahBatujajar",
+  "r": "Bandung Barat",
+  "n": "CANGKORAH - BATUJAJAR",
+  "la": -6.898131,
+  "lo": 107.502323,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F71ea14f7-d25b-48db-8afe-b48531eb4206.m3u8&n=CANGKORAH+-+BATUJAJAR",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-warung pulus cimareme",
+  "r": "Bandung Barat",
+  "n": "WARUNG PULUS - CIMAREME",
+  "la": -6.917184,
+  "lo": 107.491548,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F372cc649-a609-4613-9414-3f38ee52e5ff.m3u8&n=WARUNG+PULUS+-+CIMAREME",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/"
+ },
+ {
+  "i": "kbb-cctv_orchid_bandung",
+  "r": "Bandung Barat",
+  "n": "LEMBANG ORCHID - BANDUNG",
+  "la": -6.782605,
+  "lo": 107.64978,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2F1206e494-60c6-4367-9780-2d6ea50ab578.m3u8&n=LEMBANG+ORCHID+-+BANDUNG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ },
+ {
+  "i": "kbb-orchid_subang",
+  "r": "Bandung Barat",
+  "n": "LEMBANG ORCHID - SUBANG",
+  "la": -6.782819,
+  "lo": 107.650079,
+  "e": "player.html?u=https%3A%2F%2Fatcs-dishubkbb.urbanaccess.net%2Fmemfs%2Fa260f274-0b48-41b4-90bf-ec4f1e059d5c.m3u8&n=LEMBANG+ORCHID+-+SUBANG",
+  "p": "m3u8",
+  "source": "https://atcs.bandungbaratkab.go.id/",
+  "dead": 1
+ }
+]
