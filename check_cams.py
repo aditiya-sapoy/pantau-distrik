@@ -20,12 +20,13 @@ def check(u, timeout=8):
         })
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return r.status == 200
-    except urllib.error.HTTPError as e:
-        return e.code == 200
+    except urllib.error.HTTPError:
+        return False
     except Exception:
         return False
 
-cams = json.load(open(sys.argv[1] if len(sys.argv) > 1 else "cams.json"))
+PATH = sys.argv[1] if len(sys.argv) > 1 else "cams.json"
+cams = json.load(open(PATH))
 urls = {}
 for c in cams:
     u = extract_url(c)
@@ -45,10 +46,12 @@ print(f"cek {len(todo)} URL -> {sum(alive.values())} hidup")
 changed = 0
 for c in cams:
     u = extract_url(c)
-    dead = bool(u) and not alive.get(u, False)
+    if u not in alive:  # tidak ikut dicek (dibatasi argv[2]) -> jangan diubah
+        continue
+    dead = bool(u) and not alive[u]
     if c.get("dead") and not dead:
         c.pop("dead", None); changed += 1
     elif dead and not c.get("dead"):
         c["dead"] = 1; changed += 1
-json.dump(cams, open("cams.json", "w"), ensure_ascii=False, separators=(",", ":"))
+json.dump(cams, open(PATH, "w"), ensure_ascii=False, separators=(",", ":"))
 print(f"tag diubah: {changed} (total mati: {sum(1 for c in cams if c.get('dead'))})")

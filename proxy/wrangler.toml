@@ -3,4 +3,4 @@ main = "proxy.js"
 compatibility_date = "2025-12-01"
 
 [vars]
-TARGET_HOSTS = "jmlive.jasamarga.com,pub2.hk-opt.com,pub.hk-opt.com,pptrlive.co.id,stream.bsdtol.com,cctv.ctptollways.com,live.pbtr.co.id"
+TARGET_HOSTS = "jmlive.jasamarga.com,pub2.hk-opt.com,pub.hk-opt.com,pptrlive.co.id,stream.bsdtol.com,cctv.ctptollways.com,live.pbtr.co.id,atcs-dishub.bandung.go.id:1990,atcs.cianjurkab.go.id:5443,atcs.denpasarkota.go.id,atcs.tasikmalayakota.go.id,cctv.cirebonkota.go.id,cctv.kebumenkab.go.id,cctv.pekanbaru.go.id,cctvjss.jogjakota.go.id,dev.cctv.magelangkota.go.id,mata.wonosobokab.go.id,restreamer.magelangkota.go.id,stream.palembang.go.id,streamcctv.padang.go.id:3000,api-cctv.margaharjaya.co.id,camera.jtd.co.id,cctv.bandungkab.go.id,cctv.citramarga.com,cctv.cms.co.id,cctv.ctptollways.com:2254,cctv.kkdm.co.id,cctv.mms-corp.id,cctv.waskitabumiwira.com,cctvjorrw1.com,cijagolive.app-intracs.co.id:5443,info.serbaraja-tollroad.co.id:20443,live.pbtr.co.id:5443"

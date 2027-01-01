@@ -4,8 +4,8 @@ export default {
 
     if (url.pathname === "/health") return Response.json({ ok: true, hosts: (env.TARGET_HOSTS || "").split(",") });
 
-    // /<host>/<path> -> proxy ke host tersebut, hanya jika host ada di allowlist
-    const m = url.pathname.match(/^\/([a-z0-9.-]+)(\/.*)?$/i);
+    // /<host>[:port]/<path> -> proxy ke host tersebut, hanya jika host ada di allowlist
+    const m = url.pathname.match(/^\/([a-z0-9.-]+(?::\d+)?)(\/.*)?$/i);
     if (!m) return new Response("use /<host>/<path>", { status: 400 });
 
     const host = m[1].toLowerCase();
@@ -16,6 +16,7 @@ export default {
 
     const path = m[2] || "/";
     const target = new URL(path, `https://${host}`);
+    if (target.host !== host) return new Response("host not allowed", { status: 403 }); // path //lain.com jangan lolos
     for (const [k, v] of url.searchParams) target.searchParams.append(k, v);
 
     const headers = new Headers();

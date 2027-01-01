@@ -4,7 +4,6 @@
 Hasil di-cache di geocode.json supaya bisa dijalankan ulang tanpa kena rate-limit Nominatim.
 """
 import gzip, json, os, re, time, urllib.request, urllib.error
-from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WILAYAH_GZ = "/tmp/w.json.gz"
@@ -45,7 +44,10 @@ def geocode_all(pts):
     print(f"geocode: {len(pts)} titik, {len(todo)} belum ada di cache")
     for i, p in enumerate(todo, 1):
         k = f"{p['la']},{p['lo']}"
-        cache[k] = reverse(p["la"], p["lo"])
+        r = reverse(p["la"], p["lo"])
+        if "error" in r:  # jangan cache kegagalan, biar dicoba lagi lain kali
+            continue
+        cache[k] = r
         if i % 25 == 0:
             json.dump(cache, open(CACHE, "w"))
             print(f"  {i}/{len(todo)}")
@@ -64,7 +66,6 @@ def resolve(addr, rows):
     kab = addr.get("county") or addr.get("city") or ""
     if "jakarta" in norm(kab) or not kab or kab == "Daerah Khusus Ibukota Jakarta":
         kab = "Jakarta Selatan"  # default fallback jakarta
-    kab_is_city = bool(addr.get("city")) and not addr.get("county")
     kec = addr.get("city_district") or addr.get("suburb") or ""
     desa = addr.get("village") or addr.get("suburb") or ""
 

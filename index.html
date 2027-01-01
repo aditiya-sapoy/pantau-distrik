@@ -31,6 +31,7 @@
   .leaflet-popup-content { margin: 10px; width: 320px !important; }
   .leaflet-container a.leaflet-popup-close-button { color: #888; }
   .cam iframe { width: 320px; height: 180px; border: 0; border-radius: 4px; display: block; background: #000; }
+  .cam .off { width: 320px; height: 180px; border-radius: 4px; background: #111; color: #777; font-size: 12px; display: flex; align-items: center; justify-content: center; }
   .cam .cap { margin-top: 8px; font-size: 12px; line-height: 1.35; }
   .cam .cap b { display: block; font-weight: 600; }
   .cam .cap span { color: #8a8a8a; }
@@ -59,8 +60,8 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
-  const map = L.map("map", { zoomControl: false, attributionControl: false }).setView([-2.5, 118], 5);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(map);
+  const map = L.map("map", { zoomControl: false }).setView([-2.5, 118], 5);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
 
   // Tombol zoom
   L.control.zoom({ position: "topleft" }).addTo(map);
@@ -150,15 +151,15 @@
       return;
     }
     const lok = cur.lokasi || {};
-    el.innerHTML = '<img src="' + cur.icon + '" alt="" width="20" height="20"><span class="lbl"><b>' + esc(k.nama) + '</b> ' + cur.t + '°C</span>';
+    el.innerHTML = '<img src="' + esc(cur.icon) + '" alt="" width="20" height="20"><span class="lbl"><b>' + esc(k.nama) + '</b> ' + esc(cur.t) + '°C</span>';
     pop.innerHTML =
       '<div style="font-size:11px;color:#888;margin-bottom:6px">Prakiraan BMKG — ' + esc(lok.kotkab || k.nama) + '</div>' +
       '<div style="display:flex;gap:10px;align-items:center">' +
-        '<img src="' + cur.icon + '" width="44" alt="">' +
-        '<div><div class="temp">' + cur.t + '°C</div><div class="desc">' + cur.desc + '</div></div>' +
+        '<img src="' + esc(cur.icon) + '" width="44" alt="">' +
+        '<div><div class="temp">' + esc(cur.t) + '°C</div><div class="desc">' + esc(cur.desc) + '</div></div>' +
       '</div>' +
-      '<div class="meta" style="margin-top:8px">Kelembapan ' + cur.hu + '% · Angin ' + cur.ws + ' km/j (' + cur.wd + ')<br>' +
-        'Perbaruan ' + cur.jam + ' WIB · adm4 ' + k.adm4 + '</div>';
+      '<div class="meta" style="margin-top:8px">Kelembapan ' + esc(cur.hu) + '% · Angin ' + esc(cur.ws) + ' km/j (' + esc(cur.wd) + ')<br>' +
+        'Perbaruan ' + esc(cur.jam) + ' WIB · adm4 ' + esc(k.adm4) + '</div>';
   }
 
   function createCityPin(k) {
@@ -192,6 +193,10 @@
   };
 
   const bar = document.getElementById("bar");
+  const hitung = { kamera: 0, mati: 0, kota: 0 };
+  const updateBar = () => {
+    bar.textContent = hitung.kamera + " kamera · " + hitung.mati + " mati · " + hitung.kota + " kota cuaca";
+  };
   const weatherCache = {};
   window.cityPins = [];
   window.kotaCuaca = [];
@@ -199,9 +204,9 @@
   // Pinpoint cuaca tiap kota
   const cuacaLayers = L.layerGroup();
   const loadKotaCuaca = () => {
-    cuacaLayers.remove();
     cuacaLayers.clearLayers();
     window.cityPins = [];
+    window.kotaCuaca = [];
     const todos = KOTA_CUACA.map(k => {
       const m = createCityPin(k);
       cuacaLayers.addLayer(m);
@@ -209,13 +214,15 @@
       window.kotaCuaca.push({ nama: k.nama, adm4: k.adm4 });
       return m;
     });
-    map.addLayer(cuacaLayers);
+    if (document.getElementById("chkCuaca").checked) map.addLayer(cuacaLayers);
     // Auto-refresh 1 menit per pulau; jadwal awal digilir biar request tidak menumpuk
     const pulau = [...new Set(KOTA_CUACA.map(k => k.pulau))];
     pulau.forEach((p, i) => setTimeout(() => setInterval(() => {
+      if (!map.hasLayer(cuacaLayers)) return;
       window.cityPins.filter(m => m._k.pulau === p).forEach(refreshPin);
     }, 60000), Math.round(i * 60000 / pulau.length)));
-    bar.textContent = (window.__cams || 0) + " kamera · " + (window.deadCount || 0) + " mati · " + todos.length + " kota cuaca";
+    hitung.kota = todos.length;
+    updateBar();
   };
 
   document.getElementById("chkCuaca").onchange = e => {
@@ -253,8 +260,8 @@
 
       const pop = document.createElement("div");
       pop.className = "cam";
-      if (dead) {
-        pop.innerHTML = '<iframe src="about:blank" style="width:320px;height:180px;border:0;border-radius:4px;background:#111"></iframe>';
+      if (dead || !src) {
+        pop.innerHTML = '<div class="off">' + (dead ? 'stream mati' : 'stream tidak tersedia') + '</div>';
       } else {
         pop.innerHTML = '<iframe src="' + esc(src) + '" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>';
       }
@@ -270,9 +277,11 @@
     clusters.addLayers(layers);
     cctvLayers.addLayer(clusters);
     if (document.getElementById("chkCctv").checked) map.addLayer(cctvLayers);
-    bar.textContent = layers.length + " kamera · " + deadCount + " mati";
     window.__cams = layers.length;
-  });
+    hitung.kamera = layers.length;
+    hitung.mati = deadCount;
+    updateBar();
+  }).catch(() => { bar.textContent = "gagal memuat data kamera"; });
 </script>
 </body>
 </html>

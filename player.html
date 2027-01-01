@@ -20,15 +20,18 @@
 <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.17/dist/hls.min.js"></script>
 <script>
   const u = new URLSearchParams(location.search).get("u") || "";
+  // m3u8 banyak yang tanpa header CORS -> semua stream lewat Worker proxy
+  const PROXY = "https://pantau-distrik-proxy.staff-helix.workers.dev/";
+  const lewatProxy = s => { try { const x = new URL(s); return PROXY + x.host + x.pathname + x.search; } catch { return s; } };
   const v = document.getElementById("v"), msg = document.getElementById("msg");
   const fail = () => { v.style.display = "none"; msg.style.display = "flex"; };
   if (!u) fail();
   else if (window.Hls && Hls.isSupported()) {
     const h = new Hls({ enableWorker: false });
     h.on(Hls.Events.ERROR, (_, d) => { if (d.fatal) fail(); });
-    h.attachMedia(v); h.loadSource(u);
+    h.attachMedia(v); h.loadSource(lewatProxy(u));
   } else if (v.canPlayType("application/vnd.apple.mpegurl")) {
-    v.src = u; v.play().catch(fail); v.onerror = fail;
+    v.src = lewatProxy(u); v.play().catch(fail); v.onerror = fail;
   } else fail();
 </script>
 </body>
